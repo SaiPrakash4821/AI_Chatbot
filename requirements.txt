@@ -1,0 +1,6 @@
+streamlit>=1.29
+ollama>=0.1.6
+langchain>=0.1.0
+langchain-community>=0.0.26
+chromadb>=0.4.24
+pypdf>=3.17.4
